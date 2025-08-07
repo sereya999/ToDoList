@@ -1,0 +1,32 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Todo List Avancée</title>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Ma Todo List</h1>
+        <div class="input-container">
+            <input type="text" id="taskInput" placeholder="Ajouter une tâche...">
+            <button id="addTaskBtn">+</button>
+        </div>
+        
+        <div class="filters">
+            <button id="showAll" class="active">Toutes</button>
+            <button id="showActive">Actives</button>
+            <button id="showCompleted">Terminées</button>
+        </div>
+        
+        <ul id="taskList"></ul>
+        
+        <div class="stats">
+            <span id="taskCount">0 tâche(s) restante(s)</span>
+            <button id="clearCompleted">Effacer terminées</button>
+        </div>
+    </div>
+    <script src="assets/script.js"></script>
+</body>
+</html>
